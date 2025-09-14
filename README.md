@@ -4,8 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registration Form</title>
-    <link rel="stylesheet" href="asset/stylesheet.css">
-
 <style>
   body{
     background-color: rgba(240, 248, 255, 0.884);
@@ -171,7 +169,7 @@ table{
         <option value="Electrical Engineering"></option>
         <option value="Electronics Engineering"></option>
     </datalist>
-    <script src="asset/script.js">
+    <script>
    document.addEventListener("DOMContentLoaded", function(){
     let firstname = document.getElementById("fname");
     let Ferror = document.getElementById("ferror"); 
