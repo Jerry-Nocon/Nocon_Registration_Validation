@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="asset/stylesheet.css">
+</head>
+<body>
+    <div id="div1">
+        <label id="Registration">Registration Form</label>
+        <div>
+            <form id="Form">
+                <br>
+                <label id="Sname" >Student Information</label><br><br>
+                <table>
+                    <tr>
+                        <td><label for="fname">FirstName : <input type="text" id="fname" placeholder="firstname"></label><br><label id="ferror">hhhh</label></td>
+                        <td><label for="Lname">LastName : <input type="text" id="Lname" placeholder="lastname"></label><br><label id="lerror">hfbdh</label></td>
+                        <td><label for="Mname">Middle Initial : <input type="text" id="Mname" placeholder="(optional)" size="12"><br></label><label id="merror">hfbdh</label></td>
+                    </tr>
+                </table>
+                <label for="Suffix">Suffix</label><br>
+                <select name="Suffix" id="Suffix">
+                    <option value="">--Select--</option>
+                    <option value="Jr.">Jr.</option>
+                    <option value="Sr.">Sr.</option>
+                    <option value="I">I</option>
+                    <option value="II">II</option>
+                    <option value="III">III</option>
+                </select><br>
+                <label id="suffix">Optional</label><br><br>
+                <label for="Cnumber">Contact number<br><input type="text" id="Cnumber" placeholder="pohne number" maxlength="11"><br><label id="cnumber">hfbdh</label><br></label><br>
+                <label for="Mail">Mail<br> <input type="email" id="Mail" size="30" placeholder="email"><br></label><label id="mail">hfbdh</label><br>
+                <table>
+                    <tr>
+                        <td><label for="batch">Batch  <br><input type="text" id="batch" size="15" placeholder="example: xx" maxlength="2"><br></label></label><label id="bname">hfbdh</label><br></td>
+                        <td><label for="tech">Technology <br><input type="text" id="tech" placeholder="course" list="course"><br></label><label id="tname">hfbdh</label><br></td>
+                        <td><label for="Id">ID number  <br><input type="text" id="Id" placeholder="xxxx-xx-xxx" maxlength="9"></label><br><label id="IDname">hfbdh</label><br></td>
+                    </tr>
+                </table> 
+
+                <br>
+                <br>
+                <button>Register</button>
+            </form>
+        </div>    
+    </div>
+    <datalist id="course">
+        <option value="Computer Engineering"></option>
+        <option value="Mechanical Engineering"></option>
+        <option value="Electrical Engineering"></option>
+        <option value="Electronics Engineering"></option>
+    </datalist>
+    <script src="asset/script.js"></script>
+</body>
+</html>
